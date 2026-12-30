@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lanka-island-of-ages.github.io/sitemap.xml
